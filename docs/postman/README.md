@@ -58,6 +58,6 @@ Para repetir do zero, pare a API e rode-a de novo com `-- --reset`: os IDs e os 
 |---|---|---|---|---|---|
 | 04/10/2026 | Postman Runner | 32 | 64 | 0 | `docs/evidencias/postman/11-runner-resumo-*.png` e prints das requisições |
 | 19/10/2026 | Newman 6.2.3 | 35 | 72 | 0 | `docs/evidencias/postman/12-newman-2026-10-19.txt` (saída completa) e `.json` (relatório) |
-| 26/10/2026 | Postman Runner | 35 | 72 | 0 | `docs/evidencias/postman/13-runner-2026-10-26-parte1.png` e `-parte2.png` (Figura 6 da monografia) |
+| 26/10/2026 | Postman Runner | 35 | 72 | 0 | `docs/evidencias/postman/13-runner-2026-10-26-parte1.png` e `-parte2.png` (Figura 2 da monografia) |
 
 Entre as duas execuções, o membro passou a ter CPF e senha: a coleção ganhou testes que conferem que esses dados não saem da API (1.7 e 2.5) e as requisições 3.13 (CPF inválido), 3.14 (CPF repetido) e 3.15 (senha curta).
